@@ -14,6 +14,12 @@ A custom Home Assistant integration to connect your Navidrome server using the S
 
 This integration provides real-time information about your music server, including currently playing tracks, library statistics, and server status.
 
+## About this fork
+
+The original maintainer is no longer actively maintaining the integration, so I’m making this fork available to better support my Divooms integration, which displays album covers.
+
+This fork reports `paused` when playback is paused, then changes to `idle` after 30 seconds. The original integration reports only `playing` and `idle`.
+
 ## 🌍 Languages
 
 - English (this file)
@@ -29,7 +35,7 @@ Want to translate this integration into your language? Check the [translation gu
 1. Open HACS in Home Assistant
 2. Go to **Integrations**
 3. Click the three dots → **Custom repositories**
-4. Add: https://github.com/t3rr0rz0n3/navidrome-ha
+4. Add: https://github.com/zmgirao/navidrome-ha
 5. Select category: **Integration**
 6. Install the integration
 7. Restart Home Assistant
